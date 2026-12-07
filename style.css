@@ -1,0 +1,189 @@
+*{
+    box-sizing: border-box;
+    behavior: smooth;
+}
+html, body{
+    overflow-x: hidden;
+    width: 100%;
+    margin: 0;
+}
+
+/* default */
+
+/* nav-bar */
+
+.nav-bar{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    background-color: white;
+    align-items: center;
+    box-shadow: 0px 0px 4px black;
+    margin-bottom: 20px;
+}
+
+.logo{
+    color: lightgray;
+}
+
+.nav-links{
+    margin-right: 20px;
+}
+
+.nav-links a{
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    margin-right: 20px;
+    transition:color 1s ease, transform 0.3s ease;
+    
+}
+
+.nav-links a:hover{
+    color: black;   
+    text-decoration:underline solid yellow;
+}
+
+.menu-icon{
+    display: none;
+}
+
+/* hero-section */
+
+.hero-image{
+    position: relative;
+    min-width: 600px;
+}
+
+.hero-image img{
+    width: 100%;
+    height: 900px;
+    object-fit: cover;
+    display: block;
+}
+
+.yellow-shape{
+    position: absolute;
+    width: 460px;
+    height: 290px;
+    background-color: #ffc900;
+    top: 540px;
+    left: 78px;
+}
+
+.white-card{
+    position: absolute;
+    width: 500px;
+    height: 310px;
+    padding: 20px;
+    background-color: white;
+    top: 430px;
+    left:10%;
+    z-index: 1;
+    font-size: 23px;
+}
+.white-card h1{
+    font-weight: bold;
+}
+
+.white-card button{
+    padding: 20PX;
+    width: 180px;
+    background-color: white;
+    transition :background-color 0.7s ease;
+}
+
+.white-card button:hover{
+    background-color: black;
+    color: white;
+}
+
+
+/* for mobile */
+
+/* nav bar */
+@media (max-width : 600px){
+    *{
+        box-sizing: border-box;
+    }
+    html,body {
+        width: 100%;
+        margin: 0;
+        overflow-x: hidden;
+    }
+    .nav-bar{
+        position: relative;
+
+    }
+    .nav-links{
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: -10%;
+        width: 100%;
+        flex-direction: column;
+        background-color: white;
+        padding: 20px;
+        z-index: 10;
+    }
+    .nav-links.active{
+        display: flex;
+    }
+    .menu-icon{
+        display: block;
+    }
+
+
+/* hero-section */
+
+    .hero-image{
+    position: relative;
+    min-width: 600px;
+    }
+
+    .hero-image img{
+        width: 60%;
+        height: 700px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .yellow-shape{
+        position: absolute;
+        width: 170px;
+        height: 170px;
+        background-color: #ffc900;
+        top: 490px;
+        left: 65px;
+    }
+
+    .white-card{
+        position: absolute;
+        width: 200px;
+        height: 200px;
+        padding: 20px;
+        background-color: white;
+        top: 430px;
+        left:25%;
+        z-index: 1;
+        font-size: x-small;
+    }
+    .white-card h1{
+        font-weight: bold;
+    }
+
+    .white-card button{
+        padding: 5PX;
+        width: 100px;
+        background-color: white;
+        transition :background-color 0.7s ease;
+        font-size: x-small;
+    }
+
+    .white-card button:hover{
+        background-color: black;
+        color: white;
+    }
+
+
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- nav bar -->
+    <section class="nav-bar">
+        <div class="logo"><h1>LOGO</h1></div>
+        <div class="nav-links" id="navLinks">
+            <a href="#">HOME</a>
+            <a href="#">TEAM</a>
+            <a href="#">ABOUT </a>
+            <a href="#">LANDING</a>
+        </div>
+        <button class="menu-icon" id="menuBtn">☰</button>
+    </section>
+    
+
+    <!-- hero-section -->
+        <section class="hero-image">
+            <img src="pexels-benjaminlehman-11398216.jpg" alt="banner" >
+        </section>
+
+    <!-- yellow shape -->
+        <div class="yellow-shape"></div>
+        <!-- white-care -->
+    <div class="white-card">
+        <h1>Handyman services</h1>
+
+        <p>
+            Sample text. Click to select the Text Element. We can do any type of work. Find what you are looking!
+        </p>
+
+        <button>CONTACT US</button>
+    </div>
+
+    <script>
+        const menuBtn = document.getElementById("menuBtn")
+        const navLinks = document.getElementById("navLinks")
+
+        menuBtn.addEventListener("click", function(){
+            navLinks.classList.toggle("active")
+        })
+    </script>
+</body>
+</html>
