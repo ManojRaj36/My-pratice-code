@@ -1,6 +1,7 @@
 *{
     box-sizing: border-box;
     behavior: smooth;
+    font-family: 'poppins', sans-serif;
 }
 html, body{
     overflow-x: hidden;
@@ -96,6 +97,320 @@ html, body{
 .white-card button:hover{
     background-color: black;
     color: white;
+}
+
+/* our services */
+
+.our-service{
+    background-image: url("./images/Yellow_brush.png");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100% auto;
+    margin: 90px;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.contents{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 540px;
+    margin-bottom: 120px;
+}
+
+.contents h1{
+    font-weight: bolder;
+    font-size: 50px;
+}
+
+.contents p{
+    font-size: 30px;
+    line-height: 1.6;
+}
+.contents button{
+    padding: 17px;
+    width: 260px;
+    background-color: black;
+    color: white;
+    transition:background-color 1.2s ease;
+}
+
+.contents button:hover{
+    background-color: white;
+    color:black ;
+}
+
+.service-cards h1{
+    font-weight: bolder;
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.services{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+    margin-bottom: 70px;
+}
+
+.cards{
+    width: 280px;
+    height: 390px;
+    background-color: white;
+    padding: 32px;
+    box-shadow: 0px 0px 4px black;
+}
+
+.icon-circle{
+    width: 80px;
+    height: 80px;
+    background-color: #e6ad20;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+
+.cards h3{
+    font: bold;
+    font-size: 28px;
+    margin-bottom: 28px;
+}
+
+.cards p{
+    font-size: larger;
+    margin-bottom: 30px;
+    line-height: 1.4;
+}
+
+.cards a{
+    text-decoration: underline yellow;
+    color: black;
+}
+.our-service{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.img-container{
+    width: 90%;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    box-shadow: 0px 0px 5px black;
+}
+.img-container img{
+    width: 100%;
+    padding: 20px;
+}
+.img-container .texts{
+    padding: 60px;
+}
+
+.img-container .texts p{
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.img-container .texts h2{
+    text-align: center;
+}
+
+/* next-hero */
+.next-hero{
+    position: relative;
+}
+.next-hero img{
+    height: 500px;
+    width: 100%;
+    display: block;
+}
+.next-hero .texts{
+    position: absolute;
+    top: 70px;
+    left: 55%;
+
+}
+.next-hero .texts h1{
+    font-size: 50px;
+    margin-bottom: 80px;
+    font-weight: 700;
+    color: white
+}
+.next-hero .texts p{
+    font-size: 20px;
+    margin-bottom: 60px;
+    color: white;
+    line-height: 1.6;
+}
+
+.next-hero .texts button{
+    width: 180px;
+    background: transparent;
+    padding: 20px;
+    border-width: 3px;
+    border-color: white;
+    color: white;
+    transition: background-color ease 1s ;  
+}
+
+.next-hero .texts button:hover{
+    background-color: white;
+    color: black;
+}
+
+/* Get-free */
+.get-free{
+    padding: 14%;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+.get-free h1{
+    font-size: 50px;
+}
+.get-free span{
+    font-size: 25px;
+    margin-bottom: 90px;
+    line-height: 1.6;
+}
+
+.works{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-top: 40px;
+}
+.worktype{
+    width: 390px;
+    height: 140px;
+    margin-bottom: 100px;
+}
+.worktype h2{
+    font-size: 28px;
+}
+
+.worktype p{
+    font-size:18px ;
+    line-height: 1.6;
+}
+
+.underline{
+    height:2px ;
+    width: 75%;
+    border-radius: 8px;
+    border-style: solid;
+    text-align: center;
+    margin-left: 150px;
+    margin-bottom: 40px;
+}
+
+/* Easy to Book */
+/* .container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+} */
+.easy-to-book{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    padding: 14%;
+    padding-top: 0;
+    padding-bottom: 0;
+    gap: 20px;
+}
+.easy-to-book img{
+    width: 100%;
+}
+
+.easy-to-book .texts h1{
+    font-size: 50px;
+}
+
+.easy-to-book .texts p{
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.logos{
+    width: 100;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+}
+
+.easy-to-book .texts img{
+    width: 190px;
+    border-width: 3px;
+    border-radius: 8px;
+    border-color: black ;
+
+}
+
+/* contacts */
+
+.contacts{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 12%;
+    padding-top:6%;
+    padding-bottom: 6%;
+    background-color: #292d33;
+    color: white;
+    margin-top:7%;
+    gap: 70px;
+}
+
+.platforms{
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.platforms img{
+    width: 25%;
+}
+.platforms h1{
+    font-size: 35px;
+}
+.platforms p{
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.platforms input{
+    display: block;
+    margin-bottom: 36px;
+    padding: 16px;
+    width: 250px;
+    background-color: white;
+    color: gray;
+}
+
+.platforms button{
+    padding: 20px;
+    background-color:#e6ad20;
+    width: 240px;
+    font-size: 15px;
+}
+
+/* ENDING */
+
+.ending{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #333333;
+    color: white;
+}
+
+.ending .texts{
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-size: 20px;
 }
 
 
