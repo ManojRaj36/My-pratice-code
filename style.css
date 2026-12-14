@@ -414,6 +414,19 @@ html, body{
     font-size: 20px;
 }
 
+/* Animation */
+
+.reveal-left{
+    opacity: 0;
+    transform: translateX(-90px);
+    transition: all 0.8s ease;
+}
+
+.reveal-left.show{
+    opacity: 1;
+    transform: translateX(0);
+}
+
 
 /* for mobile */
 
@@ -519,22 +532,22 @@ html, body{
         display: flex;
         flex-direction: column;
         align-items: center;
-        width: 330px;
+        width: auto;
         margin-bottom: 120px;
     }
 
     .contents h1{
         font-weight: bolder;
-        font-size: 40px;
+        font-size: 30px;
     }
 
     .contents p{
-        font-size: 23px;
+        font-size: 16px;
         line-height: 1.6;
     }
     .contents button{
         padding: 17px;
-        width: 260px;
+        width: auto;
         background-color: black;
         color: white;
         transition:background-color 1.2s ease;
@@ -559,8 +572,8 @@ html, body{
     }
 
     .cards{
-        width: 280px;
-        height: 390px;
+        width: 90%;
+        height: auto;
         background-color: white;
         padding: 32px;
         box-shadow: 0px 0px 4px black;
@@ -599,7 +612,7 @@ html, body{
         align-items: center;
     }
     .img-container{
-        width: 120%;
+        width: fit-content;
         display: grid;
         grid-template-columns:1fr;
         box-shadow: 0px 0px 5px black;
@@ -609,11 +622,11 @@ html, body{
         padding: 20px;
     }
     .img-container .texts{
-        padding: 60px;
+        padding: 20px;
     }
 
     .img-container .texts p{
-        font-size: 20px;
+        font-size: 10px;
         line-height: 1.6;
     }
 
@@ -665,7 +678,7 @@ html, body{
 
     /* Get-free */
     .get-free{
-        padding: 14%;
+        padding: 11%;
         padding-top: 0;
         padding-bottom: 0;
     }
@@ -684,7 +697,7 @@ html, body{
         margin-top: 40px;
     }
     .worktype{
-        width: 290px;
+        width: fit-content;
         height: auto;
         margin-bottom: 0px;
     }
@@ -766,7 +779,7 @@ html, body{
     }
 
     .platforms{
-        width: 300px;
+        width: fit-content;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -787,7 +800,7 @@ html, body{
         display: block;
         margin-bottom: 36px;
         padding: 16px;
-        width: 250px;
+        width: 50%;
         background-color: white;
         color: gray;
     }
@@ -795,7 +808,7 @@ html, body{
     .platforms button{
         padding: 20px;
         background-color:#e6ad20;
-        width: 255px;
+        width:50%;
         font-size: 15px;
     }
 
@@ -815,6 +828,8 @@ html, body{
         font-size: 17px;
         }
 }
+
+
 
 /* For Tab */
 
@@ -1173,7 +1188,7 @@ html, body{
     }
 
     .platforms{
-        width: 300px;
+        width: 100%;
         display: flex;
         flex-direction: column;
         align-items: center;
@@ -1194,7 +1209,7 @@ html, body{
         display: block;
         margin-bottom: 36px;
         padding: 16px;
-        width: 250px;
+        width: 80%;
         background-color: white;
         color: gray;
     }
@@ -1202,7 +1217,7 @@ html, body{
     .platforms button{
         padding: 20px;
         background-color:#e6ad20;
-        width: 255px;
+        width: 80%;
         font-size: 15px;
     }
 
